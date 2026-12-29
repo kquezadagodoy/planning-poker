@@ -1,0 +1,24 @@
+{
+  "name": "planning-poker",
+  "private": true,
+  "type": "module",
+  "scripts": {
+    "dev": "vite --port 3000",
+    "build": "tsc --noEmit && vite build",
+    "start": "node server/start.mjs",
+    "test": "node --import tsx --test shared/*.test.ts server/*.test.mjs"
+  },
+  "dependencies": {
+    "lucide-react": "0.574.0",
+    "react": "19.2.5",
+    "react-dom": "19.2.5"
+  },
+  "devDependencies": {
+    "@types/node": "22.19.11",
+    "@types/react": "^19",
+    "@types/react-dom": "^19",
+    "tsx": "4.21.0",
+    "typescript": "5.9.3",
+    "vite": "7.3.6"
+  }
+}
